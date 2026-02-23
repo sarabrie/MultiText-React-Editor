@@ -1,0 +1,87 @@
+.textboard-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px;
+}
+
+.file-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.file-tab {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px 25px 0 0;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.file-tab.active {
+  background: white;
+  color: #667eea;
+  transform: translateY(-5px);
+}
+
+.file-controls {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.control-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+  background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+  color: white;
+}
+
+.control-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.files-display {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.file-window {
+  border-radius: 15px;
+  padding: 15px;
+  min-width: 250px;
+  min-height: 200px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+.file-window.active {
+  border: 3px solid #ff6b6b;
+  transform: scale(1.02);
+  box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+}
+
+.file-window:not(.active) {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.file-title {
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+}

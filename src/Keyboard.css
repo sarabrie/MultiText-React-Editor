@@ -1,0 +1,53 @@
+.keyboard-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.key-btn {
+  min-width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+}
+
+.key-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 7px 7px 15px #bebebe, -7px -7px 15px #ffffff;
+}
+
+.key-btn:active {
+  transform: translateY(1px);
+  box-shadow: 2px 2px 5px #bebebe, -2px -2px 5px #ffffff;
+}
+
+.space-btn {
+  min-width: 200px;
+}
+
+.enter-btn {
+  min-width: 80px;
+  background: linear-gradient(145deg, #4ecdc4, #45b7d1);
+  color: white;
+}
+
+.shift-btn {
+  min-width: 70px;
+  background: linear-gradient(145deg, #ff6b6b, #ff8e8e);
+  color: white;
+}
