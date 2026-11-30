@@ -36,11 +36,12 @@ function Login({ setCurrentUserEmail }) {
         }
 
         const user = JSON.parse(localStorage.getItem(email));
-        if (user.password != password)
-            setMessage('You failed to log in')
-        else
-            setMessage('welcome')
+        if (user.password !== password) {
+            setMessage('You failed to log in');
+            return;
+        }
 
+        setMessage('welcome');
         setCurrentUserEmail(email);
     }
 

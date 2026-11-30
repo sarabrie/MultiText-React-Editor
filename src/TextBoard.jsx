@@ -55,7 +55,7 @@ function TextBoard({ currentStyle, setCurrentStyle,
         const fileName = prompt('Enter the name of the file to open:');
         if (!fileName) return;
 
-        const userFiles = JSON.parse(localStorage.getItem(currentUserEmail) || '{}');
+        const userFiles = JSON.parse(localStorage.getItem(`${currentUserEmail}:files`) || '{}');
         if (!userFiles[fileName]) {
             alert("File not found!");
             return;

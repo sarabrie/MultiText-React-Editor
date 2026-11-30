@@ -21,9 +21,9 @@ function Screen({ currentMassage, currentUserEmail, highlight, change, desiredCh
         const fileName = prompt('Enter a file name');
         if (!fileName)
             return;
-        const userFiles = JSON.parse(localStorage.getItem(currentUserEmail)) || {};
+        const userFiles = JSON.parse(localStorage.getItem(`${currentUserEmail}:files`)) || {};
         userFiles[fileName] = currentMassage;
-        localStorage.setItem(currentUserEmail, JSON.stringify(userFiles));
+        localStorage.setItem(`${currentUserEmail}:files`, JSON.stringify(userFiles));
         alert("File saved for user: " + currentUserEmail);
     }
 

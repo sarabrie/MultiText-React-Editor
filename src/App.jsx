@@ -13,8 +13,8 @@ const App = () => {
     const [messageHistory, setMessageHistory] = useState([[]]);
     const [historyIndex, setHistoryIndex] = useState(0);
     const [currentStyle, setCurrentStyle] = useState({
-        font: "italic",
-        size: "16px",
+        fontFamily: "Arial",
+        fontSize: "16px",
         color: "blue"
     });
 
@@ -26,6 +26,9 @@ const App = () => {
     return (
         <TextBoard 
         currentStyle={currentStyle}
+        setCurrentStyle={setCurrentStyle}
+        currentUserEmail={currentUserEmail}
+        setCurrentUserEmail={setCurrentUserEmail}
         messageHistory={messageHistory}
         setMessageHistory={setMessageHistory}
         historyIndex={historyIndex}
